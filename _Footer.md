@@ -1,1 +1,1 @@
-BotL was built by Ian Horswill. This wiki is maintained by Ethan Robison
+BotL was built by Ian Horswill. This wiki is maintained by Ethan Robison.
