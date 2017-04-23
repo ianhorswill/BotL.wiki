@@ -33,7 +33,11 @@ Three global variables are built in to BotL and are automatically set whenever C
 - `$this`
 > Set to the UnityComponent on which the `IsTrue` method is called.
 - `$gameObject`
+> Set to the GameObject on which `IsTrue` is called, or if `IsTrue` is called on a Component, then on its GameObject.
+- `$time`
+> Set to Unity's `Time.time`.
 
+In BotL, new global's can be declared with `global name=initial_value`. This declaration needs to come before the first use of the variable, and `name` should not be prepended with `$`.
 
 ## Function Calls
 
