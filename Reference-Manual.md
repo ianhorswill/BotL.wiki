@@ -3,7 +3,7 @@
 ## Constants
 Constants can be:
 - **Integers** (-5, 1, 10)
-- Single precision **Floats**<sup>1</sup> (5.0, -3.2)
+- Single precision **Floats** (5.0, -3.2)
 >Unity uses single-precision floats, so we cater to them.
 - **Strings**
 >Strings use *double quotes*: `"This is a string."` 'This is not a string'
