@@ -61,7 +61,7 @@ Self-explanatory
 - `nonvar(X)`
 > opposite of `var(X)`
 
-### Metapredicates
+## Metapredicates
 - `not Query`
 > Runs `Query`; if `Query` succeeds, `not Query` fails, and vice versa.
 - `forall(Generator, Condition)`
